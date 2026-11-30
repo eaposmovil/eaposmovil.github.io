@@ -361,11 +361,16 @@
                 </div>
             </div>
 
-            <div class="flex justify-between items-center">
-                <span class="text-[11px] font-black text-slate-500 uppercase">Historial Completo del Cliente</span>
-                <button onclick="cobrarPorWhatsAppMovil()" class="bg-emerald-600 text-white px-3 py-1 rounded-xl font-bold text-[11px]">
-                    📲 Estado por WhatsApp
-                </button>
+            <div class="flex justify-between items-center gap-1">
+                <span class="text-[11px] font-black text-slate-500 uppercase">Historial Completo</span>
+                <div class="flex items-center space-x-1">
+                    <button type="button" onclick="copiarCobroWhatsAppMovil()" class="bg-slate-200 text-slate-900 px-2.5 py-1 rounded-xl font-black text-[11px]">
+                        📋 Copiar
+                    </button>
+                    <button type="button" onclick="cobrarPorWhatsAppMovil()" class="bg-emerald-600 text-white px-2.5 py-1 rounded-xl font-bold text-[11px]">
+                        📲 WhatsApp
+                    </button>
+                </div>
             </div>
 
             <div id="mc-movimientos" class="flex-1 overflow-y-auto divide-y text-xs space-y-1"></div>
