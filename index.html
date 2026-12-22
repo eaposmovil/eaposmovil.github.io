@@ -158,7 +158,7 @@
 
     <!-- CABECERA FIJA CON SELECTOR DE SUCURSAL Y BOTÓN WHATSAPP (GERENTE) -->
     <header id="header-eapos-movil" class="bg-slate-900 text-white px-3.5 py-2.5 sticky top-0 z-30 shadow space-y-2">
-        <div class="flex justify-between items-center">
+        <div class="flex flex-wrap justify-between items-center gap-1.5">
             <div class="flex items-center space-x-2">
                 <img src="logo_eapos.png" onerror="this.style.display='none'" class="h-6 w-6 rounded bg-white p-0.5 object-contain">
                 <div>
@@ -166,9 +166,15 @@
                     <div id="m-header-usuario" class="text-[10px] text-slate-400 mt-0.5">---</div>
                 </div>
             </div>
-            <div class="flex items-center space-x-1">
+            <div class="flex flex-wrap items-center justify-end gap-1">
                 <button id="btn-config-ws-gerente" onclick="abrirModalConfigWhatsApp()" class="hidden bg-emerald-700 hover:bg-emerald-600 border border-emerald-500 px-2 py-1.5 rounded-xl text-[11px] font-bold text-white" title="Modificar mensaje preestablecido de WhatsApp (Solo Gerente)">
                     💬 Msj
+                </button>
+                <button id="btn-m-ia-chat" onclick="if(typeof abrirDrawerIaMovil==='function')abrirDrawerIaMovil()" class="hidden bg-[#2563EB] border border-blue-500 px-2 py-1.5 rounded-xl text-[11px] font-black text-white" title="Asistente IA">
+                    ✨ IA
+                </button>
+                <button id="btn-m-gastos-caja" onclick="if(typeof abrirModalGastosCajaMovil==='function')abrirModalGastosCajaMovil()" class="bg-slate-800 border border-slate-700 px-2 py-1.5 rounded-xl text-[11px] font-bold text-amber-300" title="Registrar Gasto de Caja Chica">
+                    📤 Gasto
                 </button>
                 <button onclick="ajustarTasaDesdeMovil()" class="bg-slate-800 border border-slate-700 px-2 py-1.5 rounded-xl text-[11px] font-mono font-bold text-emerald-400">
                     BCV: <span id="m-header-tasa">...</span> ✏️
