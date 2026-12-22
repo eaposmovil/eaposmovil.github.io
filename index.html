@@ -22,19 +22,11 @@
         *, *::before, *::after {
             box-sizing: border-box;
         }
-        html {
-            height: auto;
-            overflow-y: auto;
+        html, body {
+            overscroll-behavior-y: contain;
             -webkit-tap-highlight-color: transparent;
         }
         body {
-            min-height: 100dvh;
-            height: auto;
-            overflow-y: auto;
-            overflow-x: clip;
-            overscroll-behavior-y: contain;
-            -webkit-overflow-scrolling: touch;
-            -webkit-tap-highlight-color: transparent;
             padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
         }
         input, textarea, select {
@@ -525,11 +517,11 @@
     </nav>
 
     <!-- CARGA DE LOS 5 MICRO-MÓDULOS MÓVILES -->
-    <script src="movil_core.js?v=5.8.3"></script>
-    <script src="movil_ventas_abonos.js?v=5.8.3"></script>
-    <script src="movil_presupuestos.js?v=5.8.3"></script>
-    <script src="movil_cxc_precios.js?v=5.8.3"></script>
-    <script src="movil_dashboard.js?v=5.8.3"></script>
+    <script src="movil_core.js?v=5.8.4"></script>
+    <script src="movil_ventas_abonos.js?v=5.8.4"></script>
+    <script src="movil_presupuestos.js?v=5.8.4"></script>
+    <script src="movil_cxc_precios.js?v=5.8.4"></script>
+    <script src="movil_dashboard.js?v=5.8.4"></script>
 
     <!-- ESCUDO ANTI-PANTALLA AZUL (TEMPORIZADOR 2.5s + CAPTURA DE FALLO FATAL EN APK) -->
     <script>
